@@ -1,0 +1,21 @@
+import random
+
+counter = 0
+
+while True:
+    user_input = input("> ")
+    if user_input == "ПОКА!":
+        counter += 1
+        if counter == 3:
+            print("ДО СВИДАНИЯ, МИЛЫЙ!")
+            break
+        else:
+            year = random.randint(1930, 1950)
+            print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+    else:
+        if user_input.isupper():
+            year = random.randint(1930, 1950)
+            print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+        else:
+            print("АСЬ?! ГОВОРИ ГРОМЧЕ, ВНУЧЕК!")
+        counter = 0
